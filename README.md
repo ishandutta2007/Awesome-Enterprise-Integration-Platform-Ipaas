@@ -128,10 +128,18 @@ The global **Integration Platform as a Service (iPaaS)** market is estimated at 
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Integration-Platform-Ipaas&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Enterprise-Integration-Platform-Ipaas&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Integration-Platform-Ipaas&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Integration-Platform-Ipaas&type=date&legend=top-left)
 
 ---
 
 ## 🤝 How to Contribute
 
 Contributions welcome! Open a Pull Request to add or update entries. Keep descriptions factual, include official links, and verify pricing/star counts before submitting.
+
+---
+
+## ☕ Support
+
+Thank you for exploring this curated iPaaS ecosystem! If you found this repository helpful, please consider giving it a **⭐ Star**, **🍴 Forking** it, or **📢 Sharing** it with your team.
+
+If you'd like to support ongoing maintenance and curation, you can also [buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007).
