@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#141e38"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid Pattern -->
+  <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+    <path d="M0 80 H1200 M0 160 H1200 M0 240 H1200"/>
+    <path d="M200 0 V320 M400 0 V320 M600 0 V320 M800 0 V320 M1000 0 V320"/>
+  </g>
+
+  <!-- Animated Ambient Orbs (Background) -->
+  <circle cx="220" cy="90" r="140" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="160" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;200;230" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Integration Flow Lines (Background) -->
+  <g fill="none" stroke="url(#lineGrad)" stroke-width="2">
+    <path id="flow1" d="M 60 60 C 300 20, 450 280, 750 260 S 1050 40, 1140 80"/>
+    <path id="flow2" d="M 60 260 C 280 290, 500 40, 820 60 S 1020 280, 1140 240"/>
+  </g>
+
+  <!-- Animated Data Packets along Flow Lines -->
+  <circle r="4" fill="#38bdf8" filter="url(#glow)">
+    <animateMotion dur="6s" repeatCount="indefinite">
+      <mpath href="#flow1"/>
+    </animateMotion>
+  </circle>
+  <circle r="4" fill="#c084fc" filter="url(#glow)">
+    <animateMotion dur="7.5s" repeatCount="indefinite">
+      <mpath href="#flow2"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Foreground Text Backdrop (ensures title & subtitle are never obscured) -->
+  <rect x="110" y="68" width="980" height="184" rx="14" fill="#0b1021" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="136" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+    Enterprise Integration Platform (iPaaS)
+  </text>
+  <text x="600" y="178" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#94a3b8">
+    Curated Ecosystem of Commercial iPaaS, ESBs, Workflow Orchestrators &amp; Open-Source Projects
+  </text>
+  <text x="600" y="218" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#38bdf8" letter-spacing="1.5">
+    CLOUD &amp; HYBRID AUTOMATION  •  API MEDIATION  •  B2B / EDI  •  EVENT STREAMING
+  </text>
+</svg>
