@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Integration 3 (OIC)](https://oracle.com)**  
-
-  Cloud-native enterprise iPaaS uniting pre-built ERP/HCM/CX adapters, visual process automation, B2B/EDI trading partner management, and low-code Visual Builder apps.
-
-
-
-- **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)**  
-
-  Enterprise API-led connectivity and iPaaS solution bridging legacy mainframes, SAP, Salesforce, databases, and cloud microservices via reusable Anypoint Connectors and DataWeave transformations.
-
-
-
-- **[Boomi Enterprise Platform](https://boomi.com)**  
-
-  Cloud-native iPaaS suite combining low-code visual integration flows, Master Data Hub synchronization, API management, EDI/B2B connectors, and distributed hybrid runtime Atoms.
-
-
-
-- **[Workato](https://workato.com)**  
-
-  Enterprise Integration Platform-as-a-Service uniting 1,200+ pre-built SaaS, ERP, and database connectors with event-driven recipes, RBAC governance, and AI-assisted workflow building.
-
-
-
-- **[SnapLogic](https://snaplogic.com)**  
-
-  Generative integration and iPaaS platform featuring 700+ pre-built "Snaps" and SnapGPT AI pipelines for connecting enterprise applications, cloud data warehouses, and APIs.
-
-
-
-- **[Jitterbit Harmony](https://jitterbit.com)**  
-
-  Low-code enterprise iPaaS combining API integration, EDI, app builder capabilities, and pre-built templates for ERP, CRM, and e-commerce synchronization.
-
-
-
-- **[Tray.ai (formerly Tray.io)](https://tray.ai)**  
-
-  Composable AI and universal iPaaS automation platform empowering enterprise teams to build complex multi-step API integrations, AI agent workflows, and embedded customer integrations.
-
-
-
-- **[Celigo](https://celigo.com)**  
-
-  iPaaS platform renowned for pre-built ERP, e-commerce, and CRM integration apps (NetSuite, Shopify, Salesforce, SAP) with visual flow builders and automated error management.
-
-
-
-- **[Informatica Cloud Application & Data Integration (IICS / IDMC)](https://informatica.com)**  
-
-  Enterprise cloud iPaaS powered by CLAIRE AI uniting real-time API/process orchestration, high-scale ETL/ELT pipelines, API management, and Master Data Management.
-
-
-
-- **[TIBCO Cloud Integration (Flogo / BusinessWorks)](https://tibco.com)**  
-
-  Enterprise hybrid integration platform supporting API-led microservices, event-driven messaging, legacy ESB mediation, and ultra-lightweight edge integration flows.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Free Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Oracle Integration 3 (OIC)](https://oracle.com)** | Cloud-native enterprise iPaaS uniting pre-built ERP/HCM/CX adapters, visual process automation, B2B/EDI trading partner management, and low-code Visual Builder apps. | **$0.645/hour** per Message Pack (Standard Pay-As-You-Go); **$1.29/hour** (Enterprise); **$0.32/hour** (BYOL) | **30-day free trial** with **$300 in OCI credits** (Always Free OCI tier excludes active OIC instances) |
+| **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)** | Enterprise API-led connectivity and iPaaS solution bridging legacy mainframes, SAP, Salesforce, databases, and cloud microservices via reusable Anypoint Connectors and DataWeave transformations. | **$2,000/month** (billed annually at $24,000/year) | **30-day free trial** with full platform portfolio access (no credit card required) |
+| **[Boomi Enterprise Platform](https://boomi.com)** | Cloud-native iPaaS suite combining low-code visual integration flows, Master Data Hub synchronization, API management, EDI/B2B connectors, and distributed hybrid runtime Atoms. | **$99/month** (Pay-As-You-Go) + $0.05 per Boomi Message | **30-day free trial** ($0) with core integration features, low-code tools, data mapping, and basic API management |
+| **[Workato](https://workato.com)** | Enterprise Integration Platform-as-a-Service uniting 1,200+ pre-built SaaS, ERP, and database connectors with event-driven recipes, RBAC governance, and AI-assisted workflow building. | **$75–$100/month** (Pro self-service plan, credit-based) | **Free forever tier ($0)** with a one-time grant of **50,000 credits** to build and test recipes |
+| **[SnapLogic](https://snaplogic.com)** | Generative integration and iPaaS platform featuring 700+ pre-built "Snaps" and SnapGPT AI pipelines for connecting enterprise applications, cloud data warehouses, and APIs. | **~$9,995/year** (entry-level estimate; custom enterprise contracts) | **Sales-assisted PoC / Snap Trial** only (no self-service free tier or public automated trial) |
+| **[Jitterbit Harmony](https://jitterbit.com)** | Low-code enterprise iPaaS combining API integration, EDI, app builder capabilities, and pre-built templates for ERP, CRM, and e-commerce synchronization. | **~$15,000/year** (entry-level annual contract; ~$1,000+/month) | **14-day free trial** with access to Harmony cloud studio and core platform capabilities |
+| **[Tray.ai (formerly Tray.io)](https://tray.ai)** | Composable AI and universal iPaaS automation platform empowering enterprise teams to build complex multi-step API integrations, AI agent workflows, and embedded customer integrations. | **$500/month** (Tray Pro, includes $100/month usage & 3 workspaces) | **Free forever tier ($0)** with **$100 starter credit**, 1 workspace, and no time limit |
+| **[Celigo](https://celigo.com)** | iPaaS platform renowned for pre-built ERP, e-commerce, and CRM integration apps (NetSuite, Shopify, Salesforce, SAP) with visual flow builders and automated error management. | **~$600–$1,200/month** (Standard Edition; ~$6,500–$15,000+/year) | **30-day free trial** (unlimited access, no credit card); transitions to **Free Edition ($0)** limited to **2 endpoints & 1 active flow** |
+| **[Informatica Cloud Application & Data Integration (IICS / IDMC)](https://informatica.com)** | Enterprise cloud iPaaS powered by CLAIRE AI uniting real-time API/process orchestration, high-scale ETL/ELT pipelines, API management, and Master Data Management. | **~$40,000–$50,000/year** (baseline IPU consumption commitment) | **30-day free trial** per module (requires work email); limited **Free Data Loader** available |
+| **[TIBCO Cloud Integration (Flogo / BusinessWorks)](https://tibco.com)** | Enterprise hybrid integration platform supporting API-led microservices, event-driven messaging, legacy ESB mediation, and ultra-lightweight edge integration flows. | **$400/month** (Basic entry-level tier) | **30-day free trial** for cloud integration and API management evaluation |
 
 
 
