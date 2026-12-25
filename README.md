@@ -56,7 +56,7 @@ The global **Integration Platform as a Service (iPaaS)** market is estimated at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars_Count (descending).*
+*Sorted by GitHub_Stars_Count (descending).*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Flagship self-hostable workflow and iPaaS automation platform uniting 400+ pre-built SaaS/database integrations, webhook listeners, custom JavaScript/Python code nodes, and LangChain AI agents.
